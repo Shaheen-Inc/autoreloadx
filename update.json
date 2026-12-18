@@ -1,5 +1,7 @@
 {
-  "force_update": true,
-  "message": "New version available. Please update to continue.",
-  "play_store_link": "https://play.google.com/store/apps/details?id=com.shaheen.autoreloadx"
+  "emergency_update": false,
+  "version_check_enabled": true,
+  "min_version_code": 30,
+  "new_app_link": "https://play.google.com/store/apps/details?id=com.shaheen.autoreloadx",
+  "message": "A new version with Premium features is available. Please update to continue."
 }
